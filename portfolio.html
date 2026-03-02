@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Work | WebWizards Studio</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <div class="stars-container"></div>
+    <header id="header">
+        <nav class="container">
+            <div class="logo"><a href="../index.html"
+                    style="text-decoration: none; color: inherit;">Web<span>Wizards</span></a></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                <li><a href="../index.html#testimonials" class="grow">Reviews</a></li>
+                <li><a href="../index.html#contact" class="btn-primary grow">Get a Quote</a></li>
+            </ul>
+            <div class="header-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <span class="moon-icon">🌙</span>
+                    <span class="sun-icon">☀️</span>
+                </button>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main style="padding-top: 150px;">
+        <section class="portfolio">
+            <div class="container">
+                <div class="section-header" data-animate="fade-up">
+                    <span class="badge">Success Stories</span>
+                    <h2 class="section-title">Our Masterpieces</h2>
+                    <p class="section-subtitle">A collection of premium websites that helped our clients dominate their
+                        markets.</p>
+                </div>
+
+                <div class="portfolio-filter" data-animate="fade-up">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web Development</button>
+                    <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+                    <button class="filter-btn" data-filter="seo">SEO</button>
+                    <button class="filter-btn" data-filter="marketing">Digital Marketing</button>
+                </div>
+
+                <div class="portfolio-grid">
+                    <!-- Project 1 -->
+                    <div class="portfolio-item" data-cat="web" data-animate="fade-up">
+                        <div class="portfolio-img-container">
+                            <div class="item-bg" style="background: linear-gradient(135deg, #1e293b, #3b82f6);"></div>
+                            <div class="portfolio-overlay">
+                                <h3>Corporate Portal</h3>
+                                <p>Ahmedabad Manufacturing Firm</p>
+                                <button class="btn-secondary btn-sm preview-btn">Preview</button>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Amdavad Firm</h3>
+                            <p>High-performance solution for GIDC enterprise.</p>
+                            <a href="../index.html#contact" class="btn-text">Inquire <span>→</span></a>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="portfolio-item" data-cat="ecommerce" data-animate="fade-up" style="--delay: 0.1s">
+                        <div class="portfolio-img-container">
+                            <div class="item-bg" style="background: linear-gradient(135deg, #1e293b, #10b981);"></div>
+                            <div class="portfolio-overlay">
+                                <h3>Textile Shop</h3>
+                                <p>Full E-commerce Suite</p>
+                                <button class="btn-secondary btn-sm preview-btn">Preview</button>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Loom & Lace</h3>
+                            <p>Transforming traditional stores into digital powerhouses.</p>
+                            <a href="../index.html#contact" class="btn-text">Inquire <span>→</span></a>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="portfolio-item" data-cat="seo" data-animate="fade-up" style="--delay: 0.2s">
+                        <div class="portfolio-img-container">
+                            <div class="item-bg" style="background: linear-gradient(135deg, #1e293b, #f59e0b);"></div>
+                            <div class="portfolio-overlay">
+                                <h3>Logistics Growth</h3>
+                                <p>Search Engine Dominance</p>
+                                <button class="btn-secondary btn-sm preview-btn">Preview</button>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Gujarat Logistics</h3>
+                            <p>Ranking #1 for logistical services in Western India.</p>
+                            <a href="../index.html#contact" class="btn-text">Inquire <span>→</span></a>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="portfolio-item" data-cat="web" data-animate="fade-up" style="--delay: 0.3s">
+                        <div class="portfolio-img-container">
+                            <div class="item-bg" style="background: linear-gradient(135deg, #1e293b, #ef4444);"></div>
+                            <div class="portfolio-overlay">
+                                <h3>SaaS Dashboard</h3>
+                                <p>Custom Software Solutions</p>
+                                <button class="btn-secondary btn-sm preview-btn">Preview</button>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>PropertyPulse</h3>
+                            <p>A custom real estate management portal for Bodakdev.</p>
+                            <a href="../index.html#contact" class="btn-text">Inquire <span>→</span></a>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="portfolio-item" data-cat="ecommerce" data-animate="fade-up" style="--delay: 0.4s">
+                        <div class="portfolio-img-container">
+                            <div class="item-bg" style="background: linear-gradient(135deg, #1e293b, #8b5cf6);"></div>
+                            <div class="portfolio-overlay">
+                                <h3>Luxury Gifts</h3>
+                                <p>Artisanal Marketplace</p>
+                                <button class="btn-secondary btn-sm preview-btn">Preview</button>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Elite Hampers</h3>
+                            <p>Boutique portal for luxury corporate gifting.</p>
+                            <a href="../index.html#contact" class="btn-text">Inquire <span>→</span></a>
+                        </div>
+                    </div>
+
+                    <!-- Project 6 -->
+                    <div class="portfolio-item" data-cat="marketing" data-animate="fade-up" style="--delay: 0.5s">
+                        <div class="portfolio-img-container">
+                            <div class="item-bg" style="background: linear-gradient(135deg, #1e293b, #ec4899);"></div>
+                            <div class="portfolio-overlay">
+                                <h3>Ad Campaign</h3>
+                                <p>Digital Marketing ROI</p>
+                                <button class="btn-secondary btn-sm preview-btn">Preview</button>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Amdavad Eats</h3>
+                            <p>Scaling restaurant revenue through targeted digital platforms.</p>
+                            <a href="../index.html#contact" class="btn-text">Inquire <span>→</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-cta-box" data-animate="fade-up">
+                    <h3>Inspired by our work? Start your project today!</h3>
+                    <a href="../index.html#contact" class="btn-primary grow">Get a Free Quote</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <div class="logo">Web<span>Wizards</span></div>
+                <p class="footer-tagline">WebWizards Studio – Building websites that convert</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon">FB</a>
+                    <a href="#" class="social-icon">X</a>
+                    <a href="#" class="social-icon">IG</a>
+                    <a href="#" class="social-icon">LI</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <nav class="footer-nav">
+                    <a href="../index.html">Home</a>
+                    <a href="services.html">Services</a>
+                    <a href="../index.html#contact">Contact</a>
+                </nav>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Stay Strategic</h4>
+                <p>Join our newsletter for growth tips and digital magic.</p>
+                <form class="newsletter-form glass-input">
+                    <input type="email" placeholder="Email Address" required>
+                    <button type="submit" class="btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 WebWizards Studio. Premium Digital Solutions. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating CTA Group -->
+    <div class="floating-cta-group">
+        <a href="https://wa.me/919999999999" class="floating-btn whatsapp" target="_blank">
+            <span class="btn-icon">💬</span>
+            <span class="btn-text">WhatsApp Us</span>
+        </a>
+        <a href="../index.html#contact" class="floating-btn start-project grow">
+            <span class="btn-icon">🚀</span>
+            <span class="btn-text">Start Project</span>
+        </a>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div id="portfolio-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <div class="modal-content">
+            <div id="modal-image-placeholder" class="modal-img"></div>
+            <div class="modal-text">
+                <h2 id="modal-title">Project Name</h2>
+                <p id="modal-desc">Project Description</p>
+                <a href="../index.html#contact" class="btn-primary modal-cta">Inquire About This Service</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
